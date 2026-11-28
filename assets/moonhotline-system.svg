@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 392" width="1200" height="392" role="img" aria-labelledby="title desc">
+  <title id="title">Moonhotline — All in AI · AI for Good · Seller &amp; Builder</title>
+  <desc id="desc">Monochrome grey bilingual architectural diagram connecting Builder (Agent Loop, Graph, Harness) and Seller (B = MAP) through OODA, grounded in High Agency, Adapt &amp; Embrace Change, and Resilience.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+
+      @keyframes flowFwd {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes spinDial {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+
+      .flow-main {
+        stroke-dasharray: 5 7;
+        animation: flowFwd 2s linear infinite;
+      }
+      .flow-sub {
+        stroke-dasharray: 4 6;
+        animation: flowFwd 2.6s linear infinite;
+      }
+      .dial-spin {
+        transform-origin: 600px 186px;
+        animation: spinDial 32s linear infinite;
+      }
+      .pulse-dot {
+        animation: breathe 3s ease-in-out infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .flow-main, .flow-sub, .dial-spin, .pulse-dot { animation: none; }
+      }
+    </style>
+
+    <pattern id="swissGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#9e9e9e" opacity="0.38" />
+    </pattern>
+
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1.2 1.8 L 8.2 5 L 1.2 8.2" fill="none" stroke="#3a3a3a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+    <marker id="arrowMid" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1.2 1.8 L 8.2 5 L 1.2 8.2" fill="none" stroke="#6e6e6e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+
+  <!-- ==================== STUDIO GREY BASE CANVAS ==================== -->
+  <rect x="1" y="1" width="1198" height="390" rx="12" fill="#e5e5e5" stroke="#c9c9c9" stroke-width="1" />
+  <rect x="2" y="2" width="1196" height="388" rx="11" fill="url(#swissGrid)" />
+
+  <!-- Subtle architectural corner registration marks -->
+  <g stroke="#757575" stroke-width="1" opacity="0.45">
+    <path d="M 14 22 V 14 H 22" fill="none" />
+    <path d="M 1178 14 H 1186 V 22" fill="none" />
+    <path d="M 14 370 V 378 H 22" fill="none" />
+    <path d="M 1178 378 H 1186 V 370" fill="none" />
+  </g>
+
+  <!-- ==================== TOP MASTHEAD ==================== -->
+  <g>
+    <text x="32" y="38.5" class="sans" font-size="15.5" font-weight="800" letter-spacing="2.6" fill="#1c1c1c">MOONHOTLINE</text>
+
+    <line x1="198" y1="24" x2="198" y2="42" stroke="#c9c9c9" stroke-width="1" />
+
+    <text x="214" y="37.5" class="mono" font-size="11.5" font-weight="650" letter-spacing="1.4" fill="#262626">
+      ALL IN AI <tspan fill="#757575" font-weight="400">·</tspan> AI FOR GOOD
+    </text>
+
+    <!-- Right Bilingual Tag -->
+    <circle cx="922" cy="33" r="3" fill="#1c1c1c" class="pulse-dot" />
+    <text x="1168" y="37.5" text-anchor="end" class="sans" font-size="12" font-weight="600" letter-spacing="0.8" fill="#525252">
+      <tspan class="mono" font-size="11" letter-spacing="1.4" fill="#262626">SELLER &amp; BUILDER</tspan>
+      <tspan fill="#757575">  ·  </tspan>
+      <tspan fill="#525252" font-weight="500">构建与交付闭环</tspan>
+    </text>
+
+    <line x1="32" y1="58" x2="1168" y2="58" stroke="#c9c9c9" stroke-width="1" />
+  </g>
+
+  <!-- ==================== 01 / BUILDER WING ==================== -->
+  <g>
+    <rect x="32" y="78" width="474" height="214" rx="8" fill="#ededed" stroke="#cfcfcf" stroke-width="1" />
+
+    <!-- Header bar -->
+    <rect x="48" y="92" width="112" height="20" rx="4" fill="#2b2b2b" />
+    <text x="104" y="105.5" dx="0.6" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.3" fill="#ededed">01 · BUILDER</text>
+    <text x="170" y="106" class="sans" font-size="12" font-weight="600" fill="#525252">工程构建</text>
+    <text x="490" y="105.5" text-anchor="end" class="mono" font-size="10" letter-spacing="1.2" fill="#757575">AGENTIC SYSTEMS</text>
+
+    <!-- 3 Nodes: width 132 each, x = 48, 203, 358 (gaps 23px) -->
+    <!-- Node 1: Agent Loop -->
+    <g>
+      <rect x="48" y="126" width="132" height="104" rx="6" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1" />
+      <rect x="100" y="139" width="28" height="28" rx="6" fill="#dedede" />
+      <path d="M 108.5 153 A 5.5 5.5 0 1 1 114 158.5" fill="none" stroke="#1c1c1c" stroke-width="1.6" stroke-linecap="round" />
+      <path d="M 111.8 156.4 L 114.6 158.5 L 112 160.8" fill="none" stroke="#1c1c1c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="114" y="187" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1c1c1c">Agent Loop</text>
+      <text x="114" y="206" text-anchor="middle" class="sans" font-size="11" fill="#525252">意图 · 工具闭环</text>
+    </g>
+
+    <line x1="182" y1="178" x2="199" y2="178" stroke="#3a3a3a" stroke-width="1.3" marker-end="url(#arrowDark)" />
+
+    <!-- Node 2: Graph -->
+    <g>
+      <rect x="203" y="126" width="132" height="104" rx="6" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1" />
+      <rect x="255" y="139" width="28" height="28" rx="6" fill="#dedede" />
+      <line x1="264" y1="156.5" x2="269" y2="148.5" stroke="#1c1c1c" stroke-width="1.3" />
+      <line x1="274" y1="156.5" x2="269" y2="148.5" stroke="#1c1c1c" stroke-width="1.3" />
+      <line x1="264" y1="156.5" x2="274" y2="156.5" stroke="#757575" stroke-width="1.2" />
+      <circle cx="269" cy="148.5" r="2.2" fill="#1c1c1c" />
+      <circle cx="264" cy="156.5" r="2.2" fill="#1c1c1c" />
+      <circle cx="274" cy="156.5" r="2.2" fill="#1c1c1c" />
+      <text x="269" y="187" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1c1c1c">Graph</text>
+      <text x="269" y="206" text-anchor="middle" class="sans" font-size="11" fill="#525252">状态 · 流程编排</text>
+    </g>
+
+    <line x1="337" y1="178" x2="354" y2="178" stroke="#3a3a3a" stroke-width="1.3" marker-end="url(#arrowDark)" />
+
+    <!-- Node 3: Harness -->
+    <g>
+      <rect x="358" y="126" width="132" height="104" rx="6" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1" />
+      <rect x="410" y="139" width="28" height="28" rx="6" fill="#dedede" />
+      <path d="M 424 146 L 430 148.4 V 153 C 430 156.6 427.4 159.1 424 160.3 C 420.6 159.1 418 156.6 418 153 V 148.4 Z" fill="none" stroke="#1c1c1c" stroke-width="1.4" stroke-linejoin="round" />
+      <path d="M 421.4 153.2 L 423.2 155 L 426.7 151.4" fill="none" stroke="#1c1c1c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="424" y="187" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1c1c1c">Harness</text>
+      <text x="424" y="206" text-anchor="middle" class="sans" font-size="11" fill="#525252">验证 · 评测 · 护栏</text>
+    </g>
+
+    <!-- Internal Verification Return Loop -->
+    <path d="M 424 230 V 259 Q 424 265 418 265 H 120 Q 114 265 114 259 V 235" fill="none" stroke="#6e6e6e" stroke-width="1.2" class="flow-sub" marker-end="url(#arrowMid)" />
+    <rect x="171" y="255" width="196" height="20" rx="4" fill="#e5e5e5" stroke="#c2c2c2" stroke-width="1" />
+    <text x="269" y="268.5" text-anchor="middle" class="sans" font-size="10" font-weight="600" fill="#525252">
+      <tspan class="mono" font-size="9.5" letter-spacing="1">VERIFY &amp; ITERATE</tspan> · 验证迭代
+    </text>
+  </g>
+
+  <!-- ==================== CENTER OODA ENGINE ==================== -->
+  <g>
+    <!-- Upper Forward Rail: Builder -> Seller -->
+    <path d="M 506 128 C 554 128, 566 114, 600 114 C 634 114, 646 128, 690 128" fill="none" stroke="#c9c9c9" stroke-width="1.6" />
+    <path d="M 506 128 C 554 128, 566 114, 600 114 C 634 114, 646 128, 690 128" fill="none" stroke="#3a3a3a" stroke-width="1.5" class="flow-main" marker-end="url(#arrowDark)" />
+    <text x="600" y="99" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#262626">DECIDE → ACT</text>
+    <text x="600" y="85" text-anchor="middle" class="sans" font-size="10" fill="#757575">决策 · 行动</text>
+
+    <!-- Lower Feedback Rail: Seller -> Builder -->
+    <path d="M 694 244 C 646 244, 634 258, 600 258 C 566 258, 554 244, 510 244" fill="none" stroke="#c9c9c9" stroke-width="1.6" />
+    <path d="M 694 244 C 646 244, 634 258, 600 258 C 566 258, 554 244, 510 244" fill="none" stroke="#3a3a3a" stroke-width="1.5" class="flow-main" marker-end="url(#arrowDark)" />
+    <text x="600" y="276" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#262626">OBSERVE ← ORIENT</text>
+    <text x="600" y="291" text-anchor="middle" class="sans" font-size="10" fill="#757575">观察 · 校准</text>
+
+    <!-- OODA Precision Dial -->
+    <g class="dial-spin">
+      <circle cx="600" cy="186" r="49" fill="none" stroke="#6e6e6e" stroke-width="1.2" stroke-dasharray="4 6" />
+      <circle cx="600" cy="137" r="2.3" fill="#1c1c1c" />
+      <circle cx="600" cy="235" r="2.3" fill="#757575" />
+    </g>
+    <circle cx="600" cy="186" r="40" fill="#f4f4f4" stroke="#1c1c1c" stroke-width="1.5" />
+    <text x="600" y="183" dx="1.1" text-anchor="middle" class="sans" font-size="15.5" font-weight="800" letter-spacing="2.2" fill="#1c1c1c">OODA</text>
+    <text x="600" y="201" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#525252">现实闭环</text>
+  </g>
+
+  <!-- ==================== 02 / SELLER WING ==================== -->
+  <g>
+    <rect x="694" y="78" width="474" height="214" rx="8" fill="#ededed" stroke="#cfcfcf" stroke-width="1" />
+
+    <!-- Header bar -->
+    <rect x="710" y="92" width="106" height="20" rx="4" fill="#2b2b2b" />
+    <text x="763" y="105.5" dx="0.6" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.3" fill="#ededed">02 · SELLER</text>
+    <text x="826" y="106" class="sans" font-size="12" font-weight="600" fill="#525252">用户与增长</text>
+    <text x="1152" y="106" text-anchor="end" class="mono" font-size="11.5" font-weight="750" letter-spacing="1.4" fill="#1c1c1c">B = M · A · P</text>
+
+    <!-- 3 Nodes: width 132 each, x = 710, 865, 1020 (gaps 23px) -->
+    <!-- Node 1: Motivation -->
+    <g>
+      <rect x="710" y="126" width="132" height="104" rx="6" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1" />
+      <rect x="762" y="139" width="28" height="28" rx="6" fill="#dedede" />
+      <text x="776" y="157.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="750" fill="#1c1c1c">M</text>
+      <text x="776" y="187" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1c1c1c">Motivation</text>
+      <text x="776" y="206" text-anchor="middle" class="sans" font-size="11" fill="#525252">动机 · 真实价值</text>
+    </g>
+
+    <text x="853.5" y="182" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#757575">×</text>
+
+    <!-- Node 2: Ability -->
+    <g>
+      <rect x="865" y="126" width="132" height="104" rx="6" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1" />
+      <rect x="917" y="139" width="28" height="28" rx="6" fill="#dedede" />
+      <text x="931" y="157.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="750" fill="#1c1c1c">A</text>
+      <text x="931" y="187" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1c1c1c">Ability</text>
+      <text x="931" y="206" text-anchor="middle" class="sans" font-size="11" fill="#525252">能力 · 极低摩擦</text>
+    </g>
+
+    <text x="1008.5" y="182" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#757575">×</text>
+
+    <!-- Node 3: Prompt -->
+    <g>
+      <rect x="1020" y="126" width="132" height="104" rx="6" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1" />
+      <rect x="1072" y="139" width="28" height="28" rx="6" fill="#dedede" />
+      <text x="1086" y="157.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="750" fill="#1c1c1c">P</text>
+      <text x="1086" y="187" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1c1c1c">Prompt</text>
+      <text x="1086" y="206" text-anchor="middle" class="sans" font-size="11" fill="#525252">提示 · 恰当时机</text>
+    </g>
+
+    <!-- Convergence Bus -->
+    <path d="M 776 230 V 259 Q 776 265 782 265 H 1080 Q 1086 265 1086 259 V 230" fill="none" stroke="#6e6e6e" stroke-width="1.2" />
+    <line x1="931" y1="230" x2="931" y2="255" stroke="#6e6e6e" stroke-width="1.2" />
+    <rect x="822" y="255" width="218" height="20" rx="4" fill="#e5e5e5" stroke="#c2c2c2" stroke-width="1" />
+    <text x="931" y="268.5" text-anchor="middle" class="sans" font-size="10" font-weight="600" fill="#525252">
+      <tspan class="mono" font-size="9.5" letter-spacing="1">BEHAVIOR</tspan> · 真实用户行为
+    </text>
+  </g>
+
+  <!-- ==================== BOTTOM FOUNDATION: MINDSET ==================== -->
+  <g>
+    <rect x="32" y="314" width="1136" height="54" rx="8" fill="#ededed" stroke="#cfcfcf" stroke-width="1" />
+
+    <rect x="48" y="331" width="96" height="20" rx="4" fill="#dedede" />
+    <text x="96" y="344.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#262626">MINDSET · 内核</text>
+
+    <line x1="162" y1="327" x2="162" y2="355" stroke="#c9c9c9" stroke-width="1" />
+
+    <!-- Pillar 1 -->
+    <text x="320" y="345.5" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1c1c1c">
+      High Agency <tspan fill="#757575" font-weight="400">·</tspan> <tspan fill="#525252" font-weight="500" font-size="12.5">主观能动性</tspan>
+    </text>
+
+    <line x1="478" y1="327" x2="478" y2="355" stroke="#c9c9c9" stroke-width="1" />
+
+    <!-- Pillar 2 -->
+    <text x="676" y="345.5" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1c1c1c">
+      Adapt &amp; Embrace Change <tspan fill="#757575" font-weight="400">·</tspan> <tspan fill="#525252" font-weight="500" font-size="12.5">适应并拥抱变化</tspan>
+    </text>
+
+    <line x1="874" y1="327" x2="874" y2="355" stroke="#c9c9c9" stroke-width="1" />
+
+    <!-- Pillar 3 -->
+    <text x="1021" y="345.5" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1c1c1c">
+      Resilience <tspan fill="#757575" font-weight="400">·</tspan> <tspan fill="#525252" font-weight="500" font-size="12.5">困难后的韧性</tspan>
+    </text>
+  </g>
+</svg>
